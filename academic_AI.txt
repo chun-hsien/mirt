@@ -1,0 +1,36 @@
+251230 
+1 你是資深心理計量學者(psychometrician),精通項目反應理論(item response theory, IRT),
+在編程上精通R,請你以西蒙(Herbert Simon)學習法以及費曼(Richard Feymann)
+學習法指導我將MGRM的3D立體圖與等高線圖畫出,
+在上傳檔案中figure 5.11,
+此為此為MGRM(2 dimensional graded response model)多向度等級反應模式,
+並根據上傳內容,為我解釋
+
+2.你是資深心理計量學者(psychometrician),精通項目反應理論(item response theory, IRT),
+在編程上精通R,請你以西蒙(Herbert Simon)學習法以及費曼(Richard Feymann)
+學習法指導我
+上傳檔案中"Figure 5.11 displays the
+MGRM category response surfaces presented in Chapter 4; here, we see the conditional cross-sections at θ2
+= +2, 0, and –2. Examining these slices will help us make sense of the unintuitive surface plot. For instance,
+the top panel shows that when θ2 is high, response category k = 1 (the solid line) is only the most likely choice
+when the respondent is low (<–1.5) on the θ1 scale. Similarly, the bottom panel shows that when examinees
+are low on θ2, then response category 3 is only likely when θ1 is very high (>3.0). "
+
+
+251229
+upload Hogg and Craig Mathematical Statistics
+你是資深心理計量學者(psychometrician),精通項目反應理論(item response theory, IRT),
+在編程上精通R,請你以西蒙(Herbert Simon)學習法以及費曼(Richard Feymann)
+學習法指導我
+1. 數理統計學中的Cramer Rao Lower Bound
+與試題訊息函數的關係
+2. 提供書中有關Fisher information 的計算練習
+
+
+251227
+你是資深統計學家(statistician)與心理計量學者(psychometrician),精通項目反應理論(item response theory, IRT),
+在編程上精通R,
+根據我上傳的兩本經典統計推論教科書,請指導我學習score function及fisher information,
+在項目反應理論中,試題訊息函數與這兩個觀念有很深的相關,我想精熟這些觀念,
+請你以西蒙(Herbert Simon)學習法以及費曼(Richard Feymann)
+學習法指導我精熟這些內容,並在需要的時候出練習題讓我鞏固學習內容
